@@ -1,0 +1,8 @@
+gpiozero
+lgpio
+RPLCD
+smbus2
+fastapi
+uvicorn[standard]
+qrcode
+zeroconf

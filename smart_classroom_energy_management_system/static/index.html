@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Classroom</title>
+<link rel="icon" type="image/png" href="/static/favicon.png">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell" id="shell">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark" id="brand-mark"></div><div><strong>Smart Classroom</strong><span id="room"></span></div></div>
+    <nav class="desktop-nav" id="nav" aria-label="Main navigation"></nav>
+    <div class="header-status">
+      <span class="live-pill reconnect" id="live" role="status"><i></i><b id="live-text">Connecting</b></span>
+      <button class="role-pill" id="share" type="button">Share</button>
+      <button class="role-pill" id="role" type="button"></button>
+    </div>
+  </header>
+  <div id="view"></div>
+  <nav class="bottom-nav" id="bnav" aria-label="Mobile navigation"></nav>
+</div>
+<div id="modal"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

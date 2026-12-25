@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime data and secrets: never commit these
+data/
+certs/
+*.db
+.env
